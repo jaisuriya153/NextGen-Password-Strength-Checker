@@ -1,0 +1,9 @@
+customtkinter
+pillow
+matplotlib
+plotly
+pandas
+numpy
+reportlab
+sqlite3
+regex
